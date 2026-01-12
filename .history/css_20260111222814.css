@@ -1,0 +1,13 @@
+label{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    letter-spacing: 7px;
+    margin: 10px 0;
+    color:green
+}
+select{
+    padding: 10px;
+    font-size: 16px;
+}
+select::p

@@ -1,0 +1,25 @@
+label{
+    font-size: 20px;
+    font-weight: bold;
+    line-height: 1;
+    letter-spacing: 7px;
+    margin: 10px 0;
+    color:green
+}
+select {
+  padding: 0.5em 0.5em;
+
+  &.different {
+    @include background-up-down(purple);
+    appearance: none;
+    background-origin: content-box;
+    background-position: right -1em center;
+    background-repeat: no-repeat;
+    background-size: auto;
+    box-sizing: border-box;
+    padding-right: 1.5em;
+  }
+}
+select::picker-icon{
+    color:red; background-color: red;
+}

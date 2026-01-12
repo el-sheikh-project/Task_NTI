@@ -1,0 +1,24 @@
+label {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 7px;
+  margin: 10px 0;
+  color: green;
+}
+select {
+  appearance: none;
+  background-color: transparent;
+  border: none;
+  padding: 0 1em 0 0;
+  margin: 0;
+  width: 25%;
+  font-family: inherit;
+  font-size: inherit;
+  cursor: inherit;
+  line-height: inherit;
+}
+select::picker-icon {
+  color: red;
+  background-color: red;
+}

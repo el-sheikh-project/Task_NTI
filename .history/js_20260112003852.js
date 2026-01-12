@@ -1,0 +1,70 @@
+// (async function GetData() {
+//   const response = await fetch("./rockbands.json");
+//   rockData = await response.json();
+//   loadData(rockData);
+// })();
+
+// function loadData(Data) {
+//   let Brands = Object.keys(Data);
+
+//   let selectContainer = document.querySelector("#SelectBrand");
+
+//   Brands.forEach((brand) => {
+//     selectContainer.innerHTML += `  <option value="${brand}">${brand}</option>   `;
+//   });
+//   let Actorss = document.querySelector("#Actors");
+
+//   selectContainer.addEventListener("change", function () {
+//     if (selectContainer.value != "") {
+//      Actorss.parentElement.style.display = 'inline'
+//     }
+//     let SelectOptions = document.getElementById("SelectBrand").selectedIndex;
+//     let SelectOptionsVal =
+//       document.getElementById("SelectBrand").options[SelectOptions].value;
+//     const Actors = Data[SelectOptionsVal];
+
+//     Actorss.innerHTML = "";
+//     Actors.forEach((BrandACtors) => {
+//       Actorss.innerHTML += `  <option value="${BrandACtors.value}">${BrandACtors.name}</option>   `;
+//     });
+//   });
+//   Actorss.addEventListener("change", function (e) {
+//     window.open(e.target.value);
+//   });
+// }
+let x = document.querySelectorAll(".form-group  input[id]");
+let [name, age] = x;
+let Gender = document.querySelectorAll(".form-group .gender-option input");
+let select = document.querySelector("#favoriteColor");
+let gender;
+
+if (name == '' && age == '') {
+  document.querySelector("#submit").removeEventListener('click' ,  HandelLogin)}
+let cont = 0;
+
+
+
+function HandelLogin(e) {
+  
+  e.preventDefault();
+
+  Gender.forEach((x) => {
+    if (x.checked) {
+      gender = x.value;
+    }
+  });
+  cont++;
+  let person = {
+    name: name.value,
+    age: age.value,
+    gender: gender,
+    b_color: select.value,
+    cont: cont,
+  };
+
+  // set local storge
+
+  localStorage.setItem("person", JSON.stringify(person));
+  window.open("./Hello.html");}
+
+document.querySelector("#submit").addEventListener("click",HandelLogin );

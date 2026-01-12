@@ -1,0 +1,33 @@
+:root {
+  --select-border: #777;
+  --select-focus: blue;
+  --select-arrow: var(--select-border);
+}
+*{
+    box-sizing:border-box;
+    
+}
+
+spam label {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 4px;
+  margin: 10px 0;
+  color: green;
+}
+select {
+  width: 25%;
+  min-width: 11ch;
+  max-width: 20ch;
+  border: 1px solid var(--select-border);
+  border-radius: 0.25em;
+  padding: 0.25em 0.5em;
+  font-size: 1.25rem;
+  cursor: pointer;
+  line-height: 1.1;
+  background-color: #fff;
+  background-image: linear-gradient(to top, #f9f9f9, #fff 33%);
+  margin-right: 15px;
+}
+

@@ -1,0 +1,88 @@
+
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  user-select: none;
+}
+
+
+
+.form-group {
+  margin: 1.5rem 0;
+  
+}
+.form-Btn {
+      margin: 0 auto;
+  text-align: center;
+}
+label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #34495e;
+}
+
+select,
+#name,
+#age {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid #ced4da;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+select:focus,
+input:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.gender-selection {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.gender-option {
+  text-align: center;
+}
+
+.gender-option img {
+  width: 50%;
+  height: 50%;
+  background-position: center center;
+  background-size: cover;
+  border-radius: 12px;
+  margin-bottom: 8px;
+  border: 3px solid transparent;
+  transition: border-color 0.2s;
+}
+
+
+
+button ,.log {
+
+  background-color: #4CAF50; 
+  color: white; 
+  padding: 12px 24px; 
+  font-size: 16px;
+  font-weight: bold;
+  border: none; 
+  border-radius: 6px; 
+  cursor: pointer; 
+  transition: all 0.2s; 
+}
+
+button:hover {
+  background-color: #45a049; 
+  transform: scale(0.9); 
+}
+
+
+.log{
+  background-color: rgb(99, 14, 14); 
+
+}

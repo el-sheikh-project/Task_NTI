@@ -1,0 +1,145 @@
+:root {
+  --select-border: #777;
+  --select-focus: blue;
+  --select-arrow: var(--select-border);
+}
+*{
+    box-sizing:border-box;
+    padding: 0;
+    margin: 0;
+}
+.taskone{
+    display: flex;
+  align-items:center;
+  
+justify-content: space-evenly; 
+}
+.container{
+    width: 80%;
+    margin: 50px auto;
+
+}
+span label {
+  font-size: 20px;
+  font-weight: bold;
+  line-height: 1;
+  letter-spacing: 4px;
+  margin: 10px 0;
+  color: green;
+}
+select {
+ 
+
+  border: 1px solid var(--select-border);
+  border-radius: 0.25em;
+  padding: 0.25em 0.5em;
+  font-size: 1.25rem;
+  cursor: pointer;
+  line-height: 1.1;
+  background-color: #fff;
+  background-image: linear-gradient(to top, #f9f9f9, #fff 33%);
+  margin-right: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #f8f9fa;
+      margin: 0;
+      padding: 30px;
+      color: #333;
+    }
+
+    .container {
+      max-width: 600px;
+      margin: 0 auto;
+      background: white;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 2rem;
+    }
+
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 600;
+      color: #34495e;
+    }
+
+    select, input[type="text"], input[type="number"] {
+      width: 100%;
+      padding: 10px 14px;
+      border: 1px solid #ced4da;
+      border-radius: 6px;
+      font-size: 1rem;
+    }
+
+    select:focus, input:focus {
+      outline: none;
+      border-color: #3498db;
+      box-shadow: 0 0 0 3px rgba(52,152,219,0.15);
+    }
+
+    .gender-selection {
+      display: flex;
+      gap: 40px;
+      justify-content: center;
+      margin-top: 1rem;
+    }
+
+    .gender-option {
+      text-align: center;
+    }
+
+    .gender-option img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 12px;
+      margin-bottom: 8px;
+      border: 3px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    .gender-option input[type="radio"] {
+      display: none;
+    }
+
+    .gender-option input[type="radio"]:checked + img {
+      border-color: #3498db;
+    }
+
+    .hidden {
+      display: none;
+    }
